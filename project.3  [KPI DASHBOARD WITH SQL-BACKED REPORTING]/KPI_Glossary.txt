@@ -1,0 +1,18 @@
+OPERATIONAL KPI DASHBOARD
+KPI DEFINITIONS GLOSSARY
+
+1. DAILY ACTIVE USERS (DAU)
+Meaning: Number of unique customers active each day.
+Calculation: COUNT(DISTINCT customer_id)
+
+2. AVERAGE ORDER VALUE (AOV)
+Meaning: Average amount spent per order.
+Calculation: Total Order Value / Total Orders
+
+3. CUSTOMER CHURN RATE
+Meaning: Percentage of inactive customers.
+Calculation: (Inactive Customers / Total Customers) * 100
+
+4. ON-TIME DELIVERY RATE
+Meaning: Percentage of deliveries completed on or before promised date.
+Calculation: (On-Time Deliveries / Total Deliveries) * 100
