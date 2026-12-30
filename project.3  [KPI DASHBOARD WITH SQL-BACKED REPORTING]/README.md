@@ -1,24 +1,23 @@
-## 1. Project Overview
-This project focuses on analyzing grocery sales data to understand business performance, customer activity, sales trends, and delivery performance.
+📊 KPI Dashboard with SQL-Backed Reporting
 
-## 2. Project Objectives
-- Analyze daily active users.
-- Calculate average order value.
-- Identify customer churn rate.
-- Measure on-time delivery performance.
-- Analyze monthly sales trends.
-- Track monthly order trends.
+---
 
-## 3. Tools and Technologies
+🔹 ABOUT THE PROJECT
+
+This project focuses on analyzing grocery sales data to understand business performance, customer activity, sales trends, and delivery performance using SQL and Python.
+
+🔹 TOOLS & TECHNOLOGIES
+
 - Python
 - SQL
 - SQLite
 - Pandas
 - Matplotlib
 - NumPy
+- Streamlit
 - VS Code
 
-## 4. Key Performance Indicators (KPIs)
+🔹 KEY PERFORMANCE INDICATORS (KPIs)
 
 1. Daily Active Users
 2. Daily Average Order Value
@@ -27,9 +26,7 @@ This project focuses on analyzing grocery sales data to understand business perf
 5. Monthly Sales Trend
 6. Monthly Orders Trend
 
-## 5. Dashboard Visualizations
-
-The project contains six visualizations:
+🔹 DASHBOARD VISUALIZATIONS
 
 - Daily Active Users – Line Chart
 - Daily Average Order Value – Line Chart
@@ -38,15 +35,34 @@ The project contains six visualizations:
 - Monthly Sales Trend – Line Chart
 - Monthly Orders Trend – Line Chart
 
-## 6. Project Files
+🔹 PROJECT FILES
 
 - main.py
 - dashboard.py
 - sales.db
-- KPI_Glossary.txt
 - KPI_Dashboard.png
+- KPI_Glossary.txt
+- requirements.txt
 - README.md
 
-## 7. Conclusion
+🔹 INSTALLATION & EXECUTION
 
-This project helps understand grocery business performance using SQL and Python. The dashboard provides useful insights into customer activity, sales performance, and delivery efficiency.
+Step 1: Navigate to Project Folder
+
+cd "project.3 [KPI DASHBOARD WITH SQL-BACKED REPORTING]"
+
+Step 2: Install Dependencies
+
+python -m pip install -r requirements.txt
+
+Step 3: Run Main File
+
+python main.py
+
+Step 4: Run Dashboard
+
+streamlit run dashboard.py
+
+🔹 CONCLUSION
+
+This project provides useful insights into grocery business performance, customer activity, sales trends, and delivery efficiency through SQL and Python-based analytics.
