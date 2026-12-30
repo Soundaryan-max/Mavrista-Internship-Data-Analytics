@@ -30,15 +30,7 @@ Key Features:
 
 Technologies: Python, Pandas, Matplotlib, OpenPyXL, Excel
 
-Output: "sales_report.xlsx"
-
-Run Instructions:
-
-cd task1_final/task1_final
-python3 -m pip install -r requirements.txt
-python3 run.py
-
----
+Output: "output/sales_report.xlsx"
 
 2. Marketing Funnel Analysis Dashboard
 
@@ -55,15 +47,6 @@ Key Features:
 
 Technologies: Python, Pandas, Matplotlib, Streamlit
 
-Run Instructions:
-
-cd "Marketing Funnel.2"
-python -m pip install -r requirements.txt
-python analysis.py
-python -m streamlit run app.py
-
----
-
 3. KPI Dashboard with SQL-Backed Reporting
 
 A data analytics project that analyzes grocery sales, customer activity, sales trends, and delivery performance using SQL and Python.
@@ -77,35 +60,20 @@ Key Performance Indicators:
 - Monthly Sales Trend
 - Monthly Orders Trend
 
-Dashboard Visualizations:
-
-- Daily Active Users – Line Chart
-- Daily Average Order Value – Line Chart
-- Customer Churn Rate – Bar Chart
-- On-Time Delivery Rate – Bar Chart
-- Monthly Sales Trend – Line Chart
-- Monthly Orders Trend – Line Chart
-
 Technologies: Python, SQL, SQLite, Pandas, Matplotlib, NumPy, Streamlit
-
-Run Instructions:
-
-cd "project.3 [KPI DASHBOARD WITH SQL-BACKED REPORTING]"
-python -m pip install -r requirements.txt
-python main.py
-streamlit run dashboard.py
 
 ---
 
-🛠️ Key Learning Areas
+🛠️ Technologies Used
 
-- Data Analysis
-- Data Visualization
-- SQL and Database Management
-- Business Reporting
-- Dashboard Development
-- KPI Analysis
-- Python Programming
+- Python
+- SQL and SQLite
+- Pandas and NumPy
+- Matplotlib
+- Streamlit
+- OpenPyXL
+- Excel
+- VS Code
 
 ---
 
@@ -134,11 +102,98 @@ Mavrista-Internship-Data-Analytics/
     ├── requirements.txt
     └── KPI_Glossary.txt
 
-Note: Folder structure is based on the project organization described in the individual READMEs.
+---
+
+🚀 Installation & Execution Guide
+
+Run each project separately using the following commands.
+
+Task 1 – Sales Performance Reporting Workbook
+
+Step 1: Navigate to the project folder
+
+cd /workspaces/Mavrista-Internship-Data-Analytics/task1_final/task1_final
+
+Step 2: Install dependencies
+
+python3 -m pip install -r requirements.txt
+
+Step 3: Run the complete project
+
+python3 run.py
+
+Main Files:
+
+- "generate_data.py" – Generates sample sales data.
+- "build_report.py" – Creates the Excel report.
+- "run.py" – Runs the complete workflow.
+
+Output: "output/sales_report.xlsx"
+
+Task 2 – Marketing Funnel Analysis Dashboard
+
+Step 1: Navigate to the project folder
+
+cd "/workspaces/Mavrista-Internship-Data-Analytics/Marketing Funnel.2"
+
+Step 2: Install dependencies
+
+python -m pip install -r requirements.txt
+
+Step 3: Run the analysis
+
+python analysis.py
+
+Step 4: Run the dashboard
+
+python -m streamlit run app.py
+
+Main Files:
+
+- "analysis.py" – Performs marketing funnel analysis.
+- "app.py" – Launches the interactive dashboard.
+- "dataset.csv" – Contains marketing funnel data.
+
+Task 3 – KPI Dashboard with SQL-Backed Reporting
+
+Step 1: Navigate to the project folder
+
+cd "/workspaces/Mavrista-Internship-Data-Analytics/project.3 [KPI DASHBOARD WITH SQL-BACKED REPORTING]"
+
+Step 2: Install dependencies
+
+python -m pip install -r requirements.txt
+
+Step 3: Run the main Python file
+
+python main.py
+
+Step 4: Run the dashboard
+
+streamlit run dashboard.py
+
+Main Files:
+
+- "main.py" – Handles data processing and SQL operations.
+- "dashboard.py" – Launches the KPI dashboard.
+- "sales.db" – SQLite database.
 
 ---
 
-🎯 Internship Outcome
+📌 Important Notes
+
+- Navigate to the correct project folder before executing commands.
+- Install the required dependencies before running each project.
+- Streamlit dashboards can be accessed through the URL displayed in the terminal.
+- In GitHub Codespaces, download generated Excel reports from the output folder to view them.
+
+---
+
+🎯 Key Learning Areas
+
+Data Analysis | Data Visualization | SQL | Business Reporting | Dashboard Development | KPI Analysis | Python Programming
+
+🏆 Internship Outcome
 
 Successfully completed three Data Analytics projects, gaining practical experience in Python programming, SQL-based analysis, data visualization, Excel reporting, and interactive dashboard development.
 
