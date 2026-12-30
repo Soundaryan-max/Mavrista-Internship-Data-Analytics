@@ -14,6 +14,20 @@ using Python.
 - Matplotlib
 - VS Code
 
+## Installation
+
+Install required libraries:
+
+pip install -r requirements.txt
+
+## How to Run
+
+Run analysis:
+      python analysis.py
+
+Run dashboard:
+      streamlit run app.py
+
 ## Analysis Performed
 1. Marketing Funnel Analysis
 2. Conversion Rate Calculation
